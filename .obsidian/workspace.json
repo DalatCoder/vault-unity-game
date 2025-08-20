@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "32aab11ad9eb1230",
+    "type": "split",
+    "children": [
+      {
+        "id": "fbfc648759935b2a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a42ee8ff7a371772",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-01 - Welcome to the course.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01-01 - Welcome to the course"
+            }
+          },
+          {
+            "id": "660c308b05ad117d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-02 - Download Unity & VS Code.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01-02 - Download Unity & VS Code"
+            }
+          },
+          {
+            "id": "3b19c7b1695c2308",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-03 - Introducing Unity.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01-03 - Introducing Unity"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fd99f0376747b5bc",
+    "type": "split",
+    "children": [
+      {
+        "id": "d1accdc67a1cd077",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "68c5c4ee35e0679c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4c53afc7087794d2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "987e254f8f58d01c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "95d04487a3a29f61",
+    "type": "split",
+    "children": [
+      {
+        "id": "78c4f09e0eb728a8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d6dcf559f83fc820",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-03 - Introducing Unity.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 01-03 - Introducing Unity"
+            }
+          },
+          {
+            "id": "904b3e375a75c4d3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-03 - Introducing Unity.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 01-03 - Introducing Unity"
+            }
+          },
+          {
+            "id": "8978272e94384194",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "880106a64d60d0e2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-03 - Introducing Unity.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 01-03 - Introducing Unity"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3b19c7b1695c2308",
+  "lastOpenFiles": [
+    "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-04 - Set Up VS Code.md",
+    "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-03 - Introducing Unity.md",
+    "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-02 - Download Unity & VS Code.md",
+    "Complete Unity 3D Game Development/section-01-introduction-and-setup/01-01 - Welcome to the course.md",
+    "Complete Unity 3D Game Development/section-01-introduction-and-setup",
+    "Complete Unity 3D Game Development"
+  ]
+}
